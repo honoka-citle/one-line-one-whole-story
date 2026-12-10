@@ -1,17 +1,28 @@
 # Strategy
 
-The contest wants a whole story in one line, so the entry is a single
-sentence that still carries a full arc: a marriage with a motive, a
-death, forty years of aftermath, and a final clause that reframes
-everything before it. The twist is saved for the very end — she keeps
-the lighthouse burning not for the ships but to hide her digging — so
-the reader has to re-read the line with new eyes, which is what makes
-one line feel like a story rather than a summary.
+The brief asks for a whole story compressed into a single line, so the
+entry is one sentence engineered to carry a complete narrative arc: a
+marriage entered for a selfish reason, a death handled quickly and
+quietly, four decades of aftermath, and a closing clause that recasts
+everything the reader has just absorbed. The line runs 171 characters
+against a 240-character limit, which is the real discipline of the
+piece: every clause has to advance the plot, because there is no room
+for a wasted one.
 
-The lighthouse setting does quiet work: it gives the widow a plausible
-reason to stay isolated for decades, and the light itself flips from a
-symbol of devotion into a tool of concealment. "Buried him by spring"
-stays ambiguous about how he died, letting the closing phrase land the
-darkest reading on its own. Forty years is the load-bearing number —
-long enough that the secret-keeping becomes her whole life, which is
-the real story the line is telling.
+The construction is deliberate. "For the view" plants a shallow motive
+that later reads as a cover story. "Buried him by spring" moves fast
+and stays ambiguous about the cause of death, so the sentence never
+has to accuse anyone outright. The long middle stretch — keeping the
+light burning for forty years — sounds like devotion or duty, and the
+final clause flips it: the light was never for the ships; it was a
+blind, maintained so no one would watch her dig. That reversal forces
+a second reading, and the second reading is where the story actually
+happens.
+
+The lighthouse is doing structural work as well. It explains why a
+woman could live alone and unwatched for decades, and it turns the
+central image — a light kept burning — from a symbol of fidelity into
+an instrument of concealment. Forty years is the load-bearing
+number: it is long enough for the secret to become the shape of her
+entire life, so the line ends up being about what hiding something
+costs, measured in years.
